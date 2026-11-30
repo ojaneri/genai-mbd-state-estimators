@@ -1,0 +1,18 @@
+seed 8 frac 0.01: real 3.355 real_full 3.228 ddpm 2.9 gate gen_rfill_w0.3 2.9 audit 0.985 nval 136 | 513s total 515s
+seed 8 frac 0.02: real 3.27 real_full 3.16 ddpm 2.804 gate hyb_feat_w0.3 2.82 audit 0.985 nval 229 | 514s total 1029s
+seed 8 frac 0.05: real 2.5 real_full 2.471 ddpm 2.419 gate genphys_rfill_w0.3 2.402 audit 0.970 nval 696 | 507s total 1536s
+seed 8 frac 0.1: real 2.424 real_full 2.366 ddpm 2.388 gate genphys_rfill_w0.3 2.389 audit 0.928 nval 1573 | 498s total 2034s
+seed 9 frac 0.01: real 3.386 real_full 3.228 ddpm 2.717 gate hyb_feat_w0.3 2.754 audit 0.959 nval 140 | 510s total 2545s
+seed 9 frac 0.02: real 2.881 real_full 2.773 ddpm 2.718 gate gen_rfill_w0.3 2.718 audit 0.972 nval 293 | 512s total 3057s
+seed 9 frac 0.05: real 2.499 real_full 2.427 ddpm 2.373 gate genphys_rfill_w0.3 2.397 audit 0.970 nval 1030 | 505s total 3562s
+D:\GenAI-article\experiments\r2/run_r2.py:416: ResourceWarning: unclosed file <_io.TextIOWrapper name='D:/GenAI-article/experiments/out_r2/tank_veh1/s8/results.json' mode='w' encoding='cp1252'>
+  json.dump(res, open(f'{OUT}/results.json', 'w'), indent=1, default=float)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+seed 9 frac 0.1: real 2.412 real_full 2.338 ddpm 2.329 gate genphys_rfill_w0.3 2.294 audit 0.906 nval 1533 | 502s total 4064s
+D:\GenAI-article\experiments\r2/run_r2.py:416: ResourceWarning: unclosed file <_io.TextIOWrapper name='D:/GenAI-article/experiments/out_r2/tank_veh1/s8/results.json' mode='w' encoding='cp1252'>
+  json.dump(res, open(f'{OUT}/results.json', 'w'), indent=1, default=float)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+D:\GenAI-article\experiments\r2/run_r2.py:418: ResourceWarning: unclosed file <_io.TextIOWrapper name='D:/GenAI-article/experiments/out_r2/tank_veh1/s8/results.json' mode='w' encoding='cp1252'>
+  json.dump(res, open(f'{OUT}/results.json', 'w'), indent=1, default=float)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+done 4064s

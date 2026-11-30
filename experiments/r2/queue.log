@@ -1,0 +1,182 @@
+2026-11-24 21:08:07 start: 55 pending, lanes 1
+2026-11-24 21:08:07 launch veh1_main_s0: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/veh1/main/s0 --domain fuel --iters 50000 --hidden 128 --seeds 0,1 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-24 21:08:27 end veh1_main_s0 rc=1 20s
+2026-11-24 21:08:27 stopping queue after a failed job
+2026-11-24 21:08:47 queue empty
+2026-11-24 21:12:49 start: 55 pending, lanes 1
+2026-11-24 21:12:49 launch veh1_main_s0: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/veh1/main/s0 --domain fuel --iters 50000 --hidden 128 --seeds 0,1 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-24 21:26:04 adopt veh1_main_s0 pid 31440
+2026-11-24 21:26:05 start: 55 pending, lanes 1
+2026-11-24 22:23:46 end veh1_main_s0 rc=0 3461s
+2026-11-24 22:23:46 launch veh1_sil: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/veh1/sil --domain fuel --iters 50000 --hidden 128 --seeds 0 --fracs 0.02 --no-fidelity --export-c D:/GenAI-article/experiments/out_r2/veh1/sil
+2026-11-24 22:32:06 end veh1_sil rc=0 500s
+2026-11-24 22:32:07 launch veh2_main_s0: D:/artigos/genai-mbd-exp/data_itabira D:/GenAI-article/experiments/out_r2/veh2/main/s0 --domain fuel --res-auto --iters 50000 --hidden 128 --seeds 0,1 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-24 23:21:07 end veh2_main_s0 rc=0 2940s
+2026-11-24 23:21:07 launch cell_main_s0: D:/artigos/genai-mbd-exp/data_lghg2 D:/GenAI-article/experiments/out_r2/cell/main/s0 --domain battery --iters 50000 --hidden 128 --seeds 0,1 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-24 23:25:32 start: 55 pending, lanes 1
+2026-11-24 23:25:33 launch veh1_main_s0: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/veh1/main/s0 --domain fuel --iters 50000 --hidden 128 --seeds 0,1 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-25 00:37:33 end veh1_main_s0 rc=0 4320s
+2026-11-25 00:37:33 launch veh2_main_s0: D:/artigos/genai-mbd-exp/data_itabira D:/GenAI-article/experiments/out_r2/veh2/main/s0 --domain fuel --res-auto --iters 50000 --hidden 128 --seeds 0,1 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-25 01:28:34 end veh2_main_s0 rc=0 3060s
+2026-11-25 01:28:34 launch cell_main_s0: D:/artigos/genai-mbd-exp/data_lghg2 D:/GenAI-article/experiments/out_r2/cell/main/s0 --domain battery --iters 50000 --hidden 128 --seeds 0,1 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-25 02:39:54 end cell_main_s0 rc=0 4280s
+2026-11-25 02:39:55 launch bess_main_s0: D:/artigos/genai-mbd-exp/data_bess D:/GenAI-article/experiments/out_r2/bess/main/s0 --domain battery --test-segs 7-8 --pool-segs 1-6 --iters 50000 --hidden 128 --seeds 0,1 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-25 05:09:35 end bess_main_s0 rc=0 8980s
+2026-11-25 05:09:35 launch besst_main_s0: D:/artigos/genai-mbd-exp/data_besstemp D:/GenAI-article/experiments/out_r2/besst/main/s0 --domain bess_temp --iters 50000 --hidden 128 --seeds 0,1 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-25 07:39:16 end besst_main_s0 rc=0 8980s
+2026-11-25 07:39:16 launch veh1_main_s2: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/veh1/main/s2 --domain fuel --iters 50000 --hidden 128 --seeds 2,3 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-25 08:52:16 end veh1_main_s2 rc=0 4380s
+2026-11-25 08:52:17 launch veh2_main_s2: D:/artigos/genai-mbd-exp/data_itabira D:/GenAI-article/experiments/out_r2/veh2/main/s2 --domain fuel --res-auto --iters 50000 --hidden 128 --seeds 2,3 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-25 09:43:37 end veh2_main_s2 rc=0 3080s
+2026-11-25 09:43:37 launch cell_main_s2: D:/artigos/genai-mbd-exp/data_lghg2 D:/GenAI-article/experiments/out_r2/cell/main/s2 --domain battery --iters 50000 --hidden 128 --seeds 2,3 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-25 10:14:54 adopt cell_main_s2 pid 34304
+2026-11-25 10:14:55 start: 47 pending, lanes 1
+2026-11-25 10:57:16 end cell_main_s2 rc=0 2541s
+2026-11-25 10:57:16 launch bess_main_s2: D:/artigos/genai-mbd-exp/data_bess D:/GenAI-article/experiments/out_r2/bess/main/s2 --domain battery --test-segs 7-8 --pool-segs 1-6 --iters 50000 --hidden 128 --seeds 2,3 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-25 13:30:56 end bess_main_s2 rc=0 9220s
+2026-11-25 13:30:57 launch besst_main_s2: D:/artigos/genai-mbd-exp/data_besstemp D:/GenAI-article/experiments/out_r2/besst/main/s2 --domain bess_temp --iters 50000 --hidden 128 --seeds 2,3 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-25 16:00:17 end besst_main_s2 rc=0 8960s
+2026-11-25 16:00:17 launch veh1_curve: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/veh1/curve --domain fuel --no-gen --no-fidelity --seeds 0,1,2,3,4,5,6,7,8,9 --fracs 0.01,0.015,0.02,0.025,0.03,0.04,0.05,0.06,0.08,0.1,0.15,0.2,0.3
+2026-11-25 16:09:57 end veh1_curve rc=0 580s
+2026-11-25 16:09:58 launch veh2_curve: D:/artigos/genai-mbd-exp/data_itabira D:/GenAI-article/experiments/out_r2/veh2/curve --domain fuel --res-auto --no-gen --no-fidelity --seeds 0,1,2,3,4,5,6,7,8,9 --fracs 0.01,0.015,0.02,0.025,0.03,0.04,0.05,0.06,0.08,0.1,0.15,0.2,0.3
+2026-11-25 16:13:18 end veh2_curve rc=0 200s
+2026-11-25 16:13:18 launch cell_curve: D:/artigos/genai-mbd-exp/data_lghg2 D:/GenAI-article/experiments/out_r2/cell/curve --domain battery --no-gen --no-fidelity --seeds 0,1,2,3,4,5,6,7,8,9 --fracs 0.01,0.015,0.02,0.025,0.03,0.04,0.05,0.06,0.08,0.1,0.15,0.2,0.3
+2026-11-25 16:23:18 end cell_curve rc=0 600s
+2026-11-25 16:23:19 launch bess_curve: D:/artigos/genai-mbd-exp/data_bess D:/GenAI-article/experiments/out_r2/bess/curve --domain battery --test-segs 7-8 --pool-segs 1-6 --no-gen --no-fidelity --seeds 0,1,2,3,4,5,6,7,8,9 --fracs 0.01,0.015,0.02,0.025,0.03,0.04,0.05,0.06,0.08,0.1,0.15,0.2,0.3
+2026-11-25 16:52:19 end bess_curve rc=0 1740s
+2026-11-25 16:52:19 launch besst_curve: D:/artigos/genai-mbd-exp/data_besstemp D:/GenAI-article/experiments/out_r2/besst/curve --domain bess_temp --no-gen --no-fidelity --seeds 0,1,2,3,4,5,6,7,8,9 --fracs 0.01,0.015,0.02,0.025,0.03,0.04,0.05,0.06,0.08,0.1,0.15,0.2,0.3
+2026-11-25 17:21:59 end besst_curve rc=0 1780s
+2026-11-25 17:22:00 launch veh1_main_s4: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/veh1/main/s4 --domain fuel --iters 50000 --hidden 128 --seeds 4,5 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-25 18:34:00 end veh1_main_s4 rc=0 4320s
+2026-11-25 18:34:00 launch veh2_main_s4: D:/artigos/genai-mbd-exp/data_itabira D:/GenAI-article/experiments/out_r2/veh2/main/s4 --domain fuel --res-auto --iters 50000 --hidden 128 --seeds 4,5 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-25 19:25:00 end veh2_main_s4 rc=0 3060s
+2026-11-25 19:25:01 launch cell_main_s4: D:/artigos/genai-mbd-exp/data_lghg2 D:/GenAI-article/experiments/out_r2/cell/main/s4 --domain battery --iters 50000 --hidden 128 --seeds 4,5 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-25 20:37:01 end cell_main_s4 rc=0 4320s
+2026-11-25 20:37:02 launch bess_main_s4: D:/artigos/genai-mbd-exp/data_bess D:/GenAI-article/experiments/out_r2/bess/main/s4 --domain battery --test-segs 7-8 --pool-segs 1-6 --iters 50000 --hidden 128 --seeds 4,5 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-25 23:07:22 end bess_main_s4 rc=0 9020s
+2026-11-25 23:07:22 launch besst_main_s4: D:/artigos/genai-mbd-exp/data_besstemp D:/GenAI-article/experiments/out_r2/besst/main/s4 --domain bess_temp --iters 50000 --hidden 128 --seeds 4,5 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-26 01:37:02 end besst_main_s4 rc=0 8980s
+2026-11-26 01:37:03 launch veh1_main_s6: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/veh1/main/s6 --domain fuel --iters 50000 --hidden 128 --seeds 6,7 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-26 02:50:03 end veh1_main_s6 rc=0 4380s
+2026-11-26 02:50:04 launch veh2_main_s6: D:/artigos/genai-mbd-exp/data_itabira D:/GenAI-article/experiments/out_r2/veh2/main/s6 --domain fuel --res-auto --iters 50000 --hidden 128 --seeds 6,7 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-26 03:40:44 end veh2_main_s6 rc=0 3040s
+2026-11-26 03:40:44 launch cell_main_s6: D:/artigos/genai-mbd-exp/data_lghg2 D:/GenAI-article/experiments/out_r2/cell/main/s6 --domain battery --iters 50000 --hidden 128 --seeds 6,7 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-26 04:52:24 end cell_main_s6 rc=0 4300s
+2026-11-26 04:52:25 launch bess_main_s6: D:/artigos/genai-mbd-exp/data_bess D:/GenAI-article/experiments/out_r2/bess/main/s6 --domain battery --test-segs 7-8 --pool-segs 1-6 --iters 50000 --hidden 128 --seeds 6,7 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-26 07:21:25 end bess_main_s6 rc=0 8940s
+2026-11-26 07:21:25 launch besst_main_s6: D:/artigos/genai-mbd-exp/data_besstemp D:/GenAI-article/experiments/out_r2/besst/main/s6 --domain bess_temp --iters 50000 --hidden 128 --seeds 6,7 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-26 09:50:05 end besst_main_s6 rc=0 8920s
+2026-11-26 09:50:06 launch veh1_main_s8: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/veh1/main/s8 --domain fuel --iters 50000 --hidden 128 --seeds 8,9 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-26 11:02:26 end veh1_main_s8 rc=0 4340s
+2026-11-26 11:02:26 launch veh2_main_s8: D:/artigos/genai-mbd-exp/data_itabira D:/GenAI-article/experiments/out_r2/veh2/main/s8 --domain fuel --res-auto --iters 50000 --hidden 128 --seeds 8,9 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-26 11:53:26 end veh2_main_s8 rc=0 3060s
+2026-11-26 11:53:27 launch cell_main_s8: D:/artigos/genai-mbd-exp/data_lghg2 D:/GenAI-article/experiments/out_r2/cell/main/s8 --domain battery --iters 50000 --hidden 128 --seeds 8,9 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-26 13:06:47 end cell_main_s8 rc=0 4400s
+2026-11-26 13:06:47 launch bess_main_s8: D:/artigos/genai-mbd-exp/data_bess D:/GenAI-article/experiments/out_r2/bess/main/s8 --domain battery --test-segs 7-8 --pool-segs 1-6 --iters 50000 --hidden 128 --seeds 8,9 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-26 15:36:08 end bess_main_s8 rc=0 8960s
+2026-11-26 15:36:08 launch besst_main_s8: D:/artigos/genai-mbd-exp/data_besstemp D:/GenAI-article/experiments/out_r2/besst/main/s8 --domain bess_temp --iters 50000 --hidden 128 --seeds 8,9 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-26 18:06:08 end besst_main_s8 rc=0 9000s
+2026-11-26 18:06:09 launch shift_cell_loto_n20: D:/artigos/genai-mbd-exp/data_lghg2 D:/GenAI-article/experiments/out_r2/shift_cell_loto_n20 --domain battery --temps-train n10degC,0degC,10degC,25degC,40degC --temps-test n20degC --iters 50000 --hidden 128 --seeds 0,1,2,3,4 --fracs 0.02,0.05 --no-fidelity
+2026-11-26 19:26:09 end shift_cell_loto_n20 rc=0 4800s
+2026-11-26 19:26:09 launch shift_cell_loto_40: D:/artigos/genai-mbd-exp/data_lghg2 D:/GenAI-article/experiments/out_r2/shift_cell_loto_40 --domain battery --temps-train n20degC,n10degC,0degC,10degC,25degC --temps-test 40degC --iters 50000 --hidden 128 --seeds 0,1,2,3,4 --fracs 0.02,0.05 --no-fidelity
+2026-11-26 20:43:49 end shift_cell_loto_40 rc=0 4660s
+2026-11-26 20:43:49 launch shift_bess_rack9: D:/artigos/genai-mbd-exp/data_bess D:/GenAI-article/experiments/out_r2/shift_bess_rack9 --domain battery --test-segs 7-8 --pool-segs 1-6 --racks-train 1,5 --racks-test 9 --iters 50000 --hidden 128 --seeds 0,1,2,3,4 --fracs 0.02,0.05 --no-fidelity
+2026-11-26 22:57:10 end shift_bess_rack9 rc=0 8000s
+2026-11-26 22:57:10 launch veh1_abl_noaudit: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/veh1/abl_noaudit --domain fuel --iters 50000 --hidden 128 --no-audit --seeds 0,1,2,3,4 --fracs 0.01,0.02 --no-fidelity
+2026-11-27 00:23:30 end veh1_abl_noaudit rc=0 5180s
+2026-11-27 00:23:30 launch veh1_abl_p99: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/veh1/abl_p99 --domain fuel --iters 50000 --hidden 128 --audit-pct 0.99 --seeds 0,1,2,3,4 --fracs 0.01,0.02 --no-fidelity
+2026-11-27 01:49:10 end veh1_abl_p99 rc=0 5140s
+2026-11-27 01:49:11 launch veh1_abl_p9999: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/veh1/abl_p9999 --domain fuel --iters 50000 --hidden 128 --audit-pct 0.9999 --seeds 0,1,2,3,4 --fracs 0.01,0.02 --no-fidelity
+2026-11-27 03:15:31 end veh1_abl_p9999 rc=0 5180s
+2026-11-27 03:15:32 launch veh1_abl_dyn: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/veh1/abl_dyn --domain fuel --iters 50000 --hidden 128 --audit-dyn --seeds 0,1,2,3,4 --fracs 0.01,0.02 --no-fidelity
+2026-11-27 04:41:52 end veh1_abl_dyn rc=0 5180s
+2026-11-27 04:41:52 launch cell_abl_noaudit: D:/artigos/genai-mbd-exp/data_lghg2 D:/GenAI-article/experiments/out_r2/cell/abl_noaudit --domain battery --iters 50000 --hidden 128 --no-audit --seeds 0,1,2,3,4 --fracs 0.01,0.02 --no-fidelity
+2026-11-27 06:06:12 end cell_abl_noaudit rc=0 5060s
+2026-11-27 06:06:12 launch cell_abl_p99: D:/artigos/genai-mbd-exp/data_lghg2 D:/GenAI-article/experiments/out_r2/cell/abl_p99 --domain battery --iters 50000 --hidden 128 --audit-pct 0.99 --seeds 0,1,2,3,4 --fracs 0.01,0.02 --no-fidelity
+2026-11-27 07:30:52 end cell_abl_p99 rc=0 5080s
+2026-11-27 07:30:53 launch cell_abl_p9999: D:/artigos/genai-mbd-exp/data_lghg2 D:/GenAI-article/experiments/out_r2/cell/abl_p9999 --domain battery --iters 50000 --hidden 128 --audit-pct 0.9999 --seeds 0,1,2,3,4 --fracs 0.01,0.02 --no-fidelity
+2026-11-27 08:56:33 end cell_abl_p9999 rc=0 5140s
+2026-11-27 08:56:33 launch cell_abl_dyn: D:/artigos/genai-mbd-exp/data_lghg2 D:/GenAI-article/experiments/out_r2/cell/abl_dyn --domain battery --iters 50000 --hidden 128 --audit-dyn --seeds 0,1,2,3,4 --fracs 0.01,0.02 --no-fidelity
+2026-11-27 10:24:53 end cell_abl_dyn rc=0 5300s
+2026-11-27 10:24:54 launch bess_abl_noaudit: D:/artigos/genai-mbd-exp/data_bess D:/GenAI-article/experiments/out_r2/bess/abl_noaudit --domain battery --test-segs 7-8 --pool-segs 1-6 --iters 50000 --hidden 128 --no-audit --seeds 0,1,2,3,4 --fracs 0.01,0.02 --no-fidelity
+2026-11-27 13:41:14 end bess_abl_noaudit rc=0 11781s
+2026-11-27 13:41:15 launch bess_abl_p99: D:/artigos/genai-mbd-exp/data_bess D:/GenAI-article/experiments/out_r2/bess/abl_p99 --domain battery --test-segs 7-8 --pool-segs 1-6 --iters 50000 --hidden 128 --audit-pct 0.99 --seeds 0,1,2,3,4 --fracs 0.01,0.02 --no-fidelity
+2026-11-27 17:18:56 end bess_abl_p99 rc=0 13061s
+2026-11-27 17:18:56 launch bess_abl_p9999: D:/artigos/genai-mbd-exp/data_bess D:/GenAI-article/experiments/out_r2/bess/abl_p9999 --domain battery --test-segs 7-8 --pool-segs 1-6 --iters 50000 --hidden 128 --audit-pct 0.9999 --seeds 0,1,2,3,4 --fracs 0.01,0.02 --no-fidelity
+2026-11-27 20:24:17 end bess_abl_p9999 rc=0 11120s
+2026-11-27 20:24:17 launch bess_abl_dyn: D:/artigos/genai-mbd-exp/data_bess D:/GenAI-article/experiments/out_r2/bess/abl_dyn --domain battery --test-segs 7-8 --pool-segs 1-6 --iters 50000 --hidden 128 --audit-dyn --seeds 0,1,2,3,4 --fracs 0.01,0.02 --no-fidelity
+2026-11-27 23:55:18 end bess_abl_dyn rc=0 12661s
+2026-11-27 23:55:18 launch veh2_main_s10: D:/artigos/genai-mbd-exp/data_itabira D:/GenAI-article/experiments/out_r2/veh2/main/s10 --domain fuel --res-auto --iters 50000 --hidden 128 --seeds 10,11 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-28 00:26:38 end veh2_main_s10 rc=1 1880s
+2026-11-28 00:26:38 stopping queue after a failed job
+2026-11-28 00:26:58 queue empty
+2026-11-28 00:28:48 start: 10 pending, lanes 1
+2026-11-28 00:28:49 launch veh2_main_s10: D:/artigos/genai-mbd-exp/data_itabira D:/GenAI-article/experiments/out_r2/veh2/main/s10 --domain fuel --res-auto --iters 50000 --hidden 128 --seeds 10,11 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-28 01:20:09 end veh2_main_s10 rc=0 3080s
+2026-11-28 01:20:09 launch veh2_main_s12: D:/artigos/genai-mbd-exp/data_itabira D:/GenAI-article/experiments/out_r2/veh2/main/s12 --domain fuel --res-auto --iters 50000 --hidden 128 --seeds 12,13 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-28 02:11:09 end veh2_main_s12 rc=0 3060s
+2026-11-28 02:11:10 launch veh2_main_s14: D:/artigos/genai-mbd-exp/data_itabira D:/GenAI-article/experiments/out_r2/veh2/main/s14 --domain fuel --res-auto --iters 50000 --hidden 128 --seeds 14,15 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-28 03:03:50 end veh2_main_s14 rc=0 3160s
+2026-11-28 03:03:50 launch veh2_main_s16: D:/artigos/genai-mbd-exp/data_itabira D:/GenAI-article/experiments/out_r2/veh2/main/s16 --domain fuel --res-auto --iters 50000 --hidden 128 --seeds 16,17 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-28 03:54:30 end veh2_main_s16 rc=0 3040s
+2026-11-28 03:54:30 launch veh2_main_s18: D:/artigos/genai-mbd-exp/data_itabira D:/GenAI-article/experiments/out_r2/veh2/main/s18 --domain fuel --res-auto --iters 50000 --hidden 128 --seeds 18,19 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-28 04:45:30 end veh2_main_s18 rc=0 3060s
+2026-11-28 04:45:30 launch besst_main_s10: D:/artigos/genai-mbd-exp/data_besstemp D:/GenAI-article/experiments/out_r2/besst/main/s10 --domain bess_temp --iters 50000 --hidden 128 --seeds 10,11 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-28 07:14:51 end besst_main_s10 rc=0 8960s
+2026-11-28 07:14:51 launch besst_main_s12: D:/artigos/genai-mbd-exp/data_besstemp D:/GenAI-article/experiments/out_r2/besst/main/s12 --domain bess_temp --iters 50000 --hidden 128 --seeds 12,13 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-28 09:44:31 end besst_main_s12 rc=0 8980s
+2026-11-28 09:44:31 launch besst_main_s14: D:/artigos/genai-mbd-exp/data_besstemp D:/GenAI-article/experiments/out_r2/besst/main/s14 --domain bess_temp --iters 50000 --hidden 128 --seeds 14,15 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-28 12:14:12 end besst_main_s14 rc=0 8980s
+2026-11-28 12:14:12 launch besst_main_s16: D:/artigos/genai-mbd-exp/data_besstemp D:/GenAI-article/experiments/out_r2/besst/main/s16 --domain bess_temp --iters 50000 --hidden 128 --seeds 16,17 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-28 14:42:52 end besst_main_s16 rc=0 8920s
+2026-11-28 14:42:52 launch besst_main_s18: D:/artigos/genai-mbd-exp/data_besstemp D:/GenAI-article/experiments/out_r2/besst/main/s18 --domain bess_temp --iters 50000 --hidden 128 --seeds 18,19 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-28 17:12:13 end besst_main_s18 rc=0 8960s
+2026-11-28 17:12:14 launch cell_abl_noaudit_s5: D:/artigos/genai-mbd-exp/data_lghg2 D:/GenAI-article/experiments/out_r2/cell/abl_noaudit/s5 --domain battery --iters 50000 --hidden 128 --no-audit --seeds 5,6,7,8,9 --fracs 0.01,0.02 --no-fidelity
+2026-11-28 18:40:14 end cell_abl_noaudit_s5 rc=0 5280s
+2026-11-28 18:40:14 launch cell_abl_p99_s5: D:/artigos/genai-mbd-exp/data_lghg2 D:/GenAI-article/experiments/out_r2/cell/abl_p99/s5 --domain battery --iters 50000 --hidden 128 --audit-pct 0.99 --seeds 5,6,7,8,9 --fracs 0.01,0.02 --no-fidelity
+2026-11-28 20:05:54 end cell_abl_p99_s5 rc=0 5140s
+2026-11-28 20:05:55 launch cell_abl_p9999_s5: D:/artigos/genai-mbd-exp/data_lghg2 D:/GenAI-article/experiments/out_r2/cell/abl_p9999/s5 --domain battery --iters 50000 --hidden 128 --audit-pct 0.9999 --seeds 5,6,7,8,9 --fracs 0.01,0.02 --no-fidelity
+2026-11-28 21:31:15 end cell_abl_p9999_s5 rc=0 5120s
+2026-11-28 21:31:15 launch cell_abl_dyn_s5: D:/artigos/genai-mbd-exp/data_lghg2 D:/GenAI-article/experiments/out_r2/cell/abl_dyn/s5 --domain battery --iters 50000 --hidden 128 --audit-dyn --seeds 5,6,7,8,9 --fracs 0.01,0.02 --no-fidelity
+2026-11-28 22:56:35 end cell_abl_dyn_s5 rc=0 5120s
+2026-11-28 22:56:35 launch bess_abl_noaudit_s5: D:/artigos/genai-mbd-exp/data_bess D:/GenAI-article/experiments/out_r2/bess/abl_noaudit/s5 --domain battery --test-segs 7-8 --pool-segs 1-6 --iters 50000 --hidden 128 --no-audit --seeds 5,6,7,8,9 --fracs 0.01,0.02 --no-fidelity
+2026-11-29 02:00:16 end bess_abl_noaudit_s5 rc=0 11020s
+2026-11-29 02:00:16 launch bess_abl_p99_s5: D:/artigos/genai-mbd-exp/data_bess D:/GenAI-article/experiments/out_r2/bess/abl_p99/s5 --domain battery --test-segs 7-8 --pool-segs 1-6 --iters 50000 --hidden 128 --audit-pct 0.99 --seeds 5,6,7,8,9 --fracs 0.01,0.02 --no-fidelity
+2026-11-29 05:06:36 end bess_abl_p99_s5 rc=0 11180s
+2026-11-29 05:06:37 launch veh1_main_s10: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/veh1/main/s10 --domain fuel --iters 50000 --hidden 128 --seeds 10,11 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-29 06:18:17 end veh1_main_s10 rc=0 4300s
+2026-11-29 06:18:17 launch veh1_main_s12: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/veh1/main/s12 --domain fuel --iters 50000 --hidden 128 --seeds 12,13 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-29 07:34:37 end veh1_main_s12 rc=0 4580s
+2026-11-29 07:34:37 launch veh1_main_s14: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/veh1/main/s14 --domain fuel --iters 50000 --hidden 128 --seeds 14,15 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-29 08:45:58 end veh1_main_s14 rc=0 4280s
+2026-11-29 08:45:58 launch veh1_main_s16: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/veh1/main/s16 --domain fuel --iters 50000 --hidden 128 --seeds 16,17 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-29 09:58:38 end veh1_main_s16 rc=0 4360s
+2026-11-29 09:58:38 launch veh1_main_s18: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/veh1/main/s18 --domain fuel --iters 50000 --hidden 128 --seeds 18,19 --fracs 0.01,0.02,0.05,0.1 --audit-sens
+2026-11-29 11:17:38 end veh1_main_s18 rc=0 4740s
+2026-11-29 11:17:39 launch shift_cell_loto_n20_s5: D:/artigos/genai-mbd-exp/data_lghg2 D:/GenAI-article/experiments/out_r2/shift_cell_loto_n20/s5 --domain battery --temps-train n10degC,0degC,10degC,25degC,40degC --temps-test n20degC --iters 50000 --hidden 128 --seeds 5,6,7,8,9 --fracs 0.02,0.05 --no-fidelity
+2026-11-29 12:37:19 end shift_cell_loto_n20_s5 rc=0 4780s
+2026-11-29 12:37:19 launch shift_cell_loto_40_s5: D:/artigos/genai-mbd-exp/data_lghg2 D:/GenAI-article/experiments/out_r2/shift_cell_loto_40/s5 --domain battery --temps-train n20degC,n10degC,0degC,10degC,25degC --temps-test 40degC --iters 50000 --hidden 128 --seeds 5,6,7,8,9 --fracs 0.02,0.05 --no-fidelity
+2026-11-29 13:54:59 end shift_cell_loto_40_s5 rc=0 4660s
+2026-11-29 13:55:00 launch shift_bess_rack9_s5: D:/artigos/genai-mbd-exp/data_bess D:/GenAI-article/experiments/out_r2/shift_bess_rack9/s5 --domain battery --test-segs 7-8 --pool-segs 1-6 --racks-train 1,5 --racks-test 9 --iters 50000 --hidden 128 --seeds 5,6,7,8,9 --fracs 0.02,0.05 --no-fidelity
+2026-11-29 16:12:00 end shift_bess_rack9_s5 rc=0 8220s
+2026-11-29 16:12:00 launch tank_smoke: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/_smoke_tank --domain fuel --iters 2000 --hidden 128 --seeds 0 --fracs 0.01 --no-fidelity --tank-totals
+2026-11-29 16:16:20 end tank_smoke rc=0 260s
+2026-11-29 16:16:20 launch tank_veh1_s0: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/tank_veh1/s0 --domain fuel --iters 50000 --hidden 128 --seeds 0,1 --fracs 0.01,0.02,0.05,0.1 --no-fidelity --tank-totals
+2026-11-29 17:25:20 end tank_veh1_s0 rc=0 4140s
+2026-11-29 17:25:21 launch tank_veh1_s2: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/tank_veh1/s2 --domain fuel --iters 50000 --hidden 128 --seeds 2,3 --fracs 0.01,0.02,0.05,0.1 --no-fidelity --tank-totals
+2026-11-29 18:35:01 end tank_veh1_s2 rc=0 4180s
+2026-11-29 18:35:01 launch tank_veh1_s4: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/tank_veh1/s4 --domain fuel --iters 50000 --hidden 128 --seeds 4,5 --fracs 0.01,0.02,0.05,0.1 --no-fidelity --tank-totals
+2026-11-29 19:43:21 end tank_veh1_s4 rc=0 4100s
+2026-11-29 19:43:21 launch tank_veh1_s6: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/tank_veh1/s6 --domain fuel --iters 50000 --hidden 128 --seeds 6,7 --fracs 0.01,0.02,0.05,0.1 --no-fidelity --tank-totals
+2026-11-29 20:51:41 end tank_veh1_s6 rc=0 4100s
+2026-11-29 20:51:41 launch tank_veh1_s8: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/tank_veh1/s8 --domain fuel --iters 50000 --hidden 128 --seeds 8,9 --fracs 0.01,0.02,0.05,0.1 --no-fidelity --tank-totals
+2026-11-29 21:59:42 end tank_veh1_s8 rc=0 4080s
+2026-11-29 22:00:02 queue empty
+2026-11-30 07:09:07 start: 5 pending, lanes 1
+2026-11-30 07:09:07 launch es_veh1_s0: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/es/veh1/s0 --domain fuel --iters 50000 --hidden 128 --seeds 0,1 --fracs 0.01,0.02 --no-fidelity --es off
+2026-11-30 07:44:07 end es_veh1_s0 rc=0 2100s
+2026-11-30 07:44:08 launch es_veh1_s2: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/es/veh1/s2 --domain fuel --iters 50000 --hidden 128 --seeds 2,3 --fracs 0.01,0.02 --no-fidelity --es off
+2026-11-30 08:24:48 end es_veh1_s2 rc=0 2440s
+2026-11-30 08:24:48 launch es_veh1_s4: D:/artigos/genai-mbd-exp/data D:/GenAI-article/experiments/out_r2/es/veh1/s4 --domain fuel --iters 50000 --hidden 128 --seeds 4 --fracs 0.01,0.02 --no-fidelity --es off
+2026-11-30 08:42:49 end es_veh1_s4 rc=0 1080s
+2026-11-30 08:42:49 launch es_bess_s0: D:/artigos/genai-mbd-exp/data_bess D:/GenAI-article/experiments/out_r2/es/bess/s0 --domain battery --test-segs 7-8 --pool-segs 1-6 --iters 50000 --hidden 128 --seeds 0,1 --fracs 0.01,0.02 --no-fidelity --es off

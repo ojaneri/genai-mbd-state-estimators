@@ -1,0 +1,9 @@
+seed 6 frac 0.01: real 3.009 real_full 2.974 ddpm 3.027 gate genphys_rfill_w0.3 2.961 audit 0.979 nval 149 | 542s total 544s
+seed 6 frac 0.02: real 3.208 real_full 3.003 ddpm 2.667 gate hyb_feat_w0.3 2.701 audit 0.978 nval 218 | 545s total 1089s
+seed 6 frac 0.05: real 2.563 real_full 2.497 ddpm 2.386 gate genphys_rfill_w0.3 2.461 audit 0.976 nval 764 | 534s total 1624s
+seed 6 frac 0.1: real 2.447 real_full 2.389 ddpm 2.356 gate genphys_rfill_w0.3 2.362 audit 0.958 nval 1622 | 526s total 2150s
+seed 7 frac 0.01: real 3.416 real_full 3.135 ddpm 2.853 gate genphys_rfill_w0.3 3.206 audit 0.986 nval 146 | 542s total 2691s
+seed 7 frac 0.02: real 2.945 real_full 2.869 ddpm 2.585 gate hyb_feat_w0.3 2.598 audit 0.957 nval 256 | 603s total 3294s
+seed 7 frac 0.05: real 2.617 real_full 2.585 ddpm 2.404 gate genphys_rfill_w0.3 2.463 audit 0.963 nval 722 | 545s total 3839s
+seed 7 frac 0.1: real 2.427 real_full 2.351 ddpm 2.412 gate genphys_rfill_w0.3 2.364 audit 0.939 nval 1538 | 529s total 4368s
+done 4368s

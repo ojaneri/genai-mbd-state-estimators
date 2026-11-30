@@ -1,0 +1,18 @@
+seed 10 frac 0.01: real 46.54 real_full 44.81 ddpm 45.09 gate hyb_resid_w0.3 45.58 audit 0.771 nval 31 | 372s total 373s
+seed 10 frac 0.02: real 37.13 real_full 36.98 ddpm 36.72 gate gen_rfill_w0.3 36.72 audit 0.803 nval 17 | 373s total 746s
+seed 10 frac 0.05: real 32.92 real_full 33.19 ddpm 28.87 gate hyb_resid_w0.3 29.23 audit 0.990 nval 96 | 387s total 1133s
+seed 10 frac 0.1: real 18.76 real_full 18.61 ddpm 17.57 gate gen_rfill_w0.3 17.57 audit 0.993 nval 148 | 391s total 1524s
+Traceback (most recent call last):
+  File "D:\GenAI-article\experiments\r2/run_r2.py", line 348, in <module>
+    ch = min(cand, key=lambda k: run['v'][k]['val_MAE']); run.update(auto_choice=ch, auto_test_MAE=run['v'][ch]['test_MAE'])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: min() iterable argument is empty
+seed 10 frac 0.01: real 46.54 real_full 44.81 ddpm 43.8 gate hyb_feat_w0.3 44.08 audit 0.770 nval 31 | 390s total 390s
+seed 10 frac 0.02: real 37.13 real_full 36.98 ddpm 36.82 gate gen_rfill_w0.3 36.82 audit 0.804 nval 17 | 386s total 777s
+seed 10 frac 0.05: real 32.92 real_full 33.19 ddpm 28.84 gate hyb_resid_w0.3 29.44 audit 0.990 nval 96 | 388s total 1165s
+seed 10 frac 0.1: real 18.76 real_full 18.61 ddpm 17.55 gate hyb_feat_w0.3 17.48 audit 0.993 nval 148 | 392s total 1558s
+seed 11 frac 0.01: real 48.45 real_full 51.55 ddpm 46.6 gate real 48.45 audit 0.471 nval 0 | 357s total 1914s
+seed 11 frac 0.02: real 38.91 real_full 37.86 ddpm 37.64 gate gen_rfill_w0.3 37.64 audit 0.920 nval 34 | 372s total 2287s
+seed 11 frac 0.05: real 24.44 real_full 23.88 ddpm 23.37 gate hyb_resid_w0.3 23.67 audit 0.990 nval 204 | 390s total 2677s
+seed 11 frac 0.1: real 30.57 real_full 30.91 ddpm 31.25 gate hyb_feat_w0.3 31.22 audit 0.993 nval 199 | 388s total 3065s
+done 3065s

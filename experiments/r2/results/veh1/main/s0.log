@@ -1,0 +1,27 @@
+seed 0 frac 0.01: real 3.082 real_full 2.996 ddpm 2.673 gate hyb_feat_w0.3 2.691 audit 0.978 nval 154 | 549s total 551s
+seed 0 frac 0.02: real 2.99 real_full 2.872 ddpm 2.818 gate gen_rfill_w0.3 2.818 audit 0.975 nval 240 | 538s total 1089s
+seed 0 frac 0.05: real 2.713 real_full 2.601 ddpm 2.432 gate hyb_resid_w0.3 2.429 audit 0.975 nval 558 | 542s total 1631s
+seed 0 frac 0.1: real 2.435 real_full 2.401 ddpm 2.384 gate genphys_rfill_w0.3 2.344 audit 0.964 nval 1646 | 526s total 2157s
+D:\GenAI-article\experiments\r2/run_r2.py:404: ResourceWarning: unclosed file <_io.TextIOWrapper name='D:/GenAI-article/experiments/out_r2/veh1/main/s0/results.json' mode='w' encoding='cp1252'>
+  json.dump(res, open(f'{OUT}/results.json', 'w'), indent=1, default=float)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+seed 1 frac 0.01: real 3.345 real_full 3.169 ddpm 2.784 gate hyb_feat_w0.3 2.833 audit 0.990 nval 153 | 537s total 2694s
+D:\GenAI-article\experiments\r2/run_r2.py:404: ResourceWarning: unclosed file <_io.TextIOWrapper name='D:/GenAI-article/experiments/out_r2/veh1/main/s0/results.json' mode='w' encoding='cp1252'>
+  json.dump(res, open(f'{OUT}/results.json', 'w'), indent=1, default=float)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+seed 1 frac 0.02: real 2.834 real_full 2.709 ddpm 2.62 gate hyb_resid_w0.3 2.665 audit 0.972 nval 457 | 539s total 3234s
+D:\GenAI-article\experiments\r2/run_r2.py:404: ResourceWarning: unclosed file <_io.TextIOWrapper name='D:/GenAI-article/experiments/out_r2/veh1/main/s0/results.json' mode='w' encoding='cp1252'>
+  json.dump(res, open(f'{OUT}/results.json', 'w'), indent=1, default=float)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+seed 1 frac 0.05: real 2.617 real_full 2.569 ddpm 2.327 gate gen_rfill_w0.3 2.327 audit 0.978 nval 709 | 536s total 3769s
+D:\GenAI-article\experiments\r2/run_r2.py:404: ResourceWarning: unclosed file <_io.TextIOWrapper name='D:/GenAI-article/experiments/out_r2/veh1/main/s0/results.json' mode='w' encoding='cp1252'>
+  json.dump(res, open(f'{OUT}/results.json', 'w'), indent=1, default=float)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+seed 1 frac 0.1: real 2.45 real_full 2.375 ddpm 2.389 gate genphys_rfill_w0.3 2.383 audit 0.960 nval 1472 | 526s total 4295s
+D:\GenAI-article\experiments\r2/run_r2.py:404: ResourceWarning: unclosed file <_io.TextIOWrapper name='D:/GenAI-article/experiments/out_r2/veh1/main/s0/results.json' mode='w' encoding='cp1252'>
+  json.dump(res, open(f'{OUT}/results.json', 'w'), indent=1, default=float)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+D:\GenAI-article\experiments\r2/run_r2.py:406: ResourceWarning: unclosed file <_io.TextIOWrapper name='D:/GenAI-article/experiments/out_r2/veh1/main/s0/results.json' mode='w' encoding='cp1252'>
+  json.dump(res, open(f'{OUT}/results.json', 'w'), indent=1, default=float)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+done 4295s

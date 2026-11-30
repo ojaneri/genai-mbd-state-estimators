@@ -2,13 +2,44 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23190824.svg)](https://doi.org/10.5281/zenodo.23190824)
 
-Companion repository of the paper *"Physics-Guided Generative AI for Automotive State Estimation and Embedded Deployment"* (Rafael Santos Dominguez, Osvaldo Janeri Filho, Jeferson José de Lima, Max Mauro Dias Santos; Federal Technological University of Paraná — Ponta Grossa).
+Companion repository of the paper *"Physics-Audited, Utility-Gated Generative Data for Automotive Virtual Sensors: Cross-Domain Evidence and a Model-Based Design Demonstrator"* (first submitted as *"Physics-Guided Generative AI for Automotive State Estimation and Embedded Deployment"*) (Rafael Santos Dominguez, Osvaldo Janeri Filho, Jeferson José de Lima, Max Mauro Dias Santos; Federal Technological University of Paraná — Ponta Grossa).
 
 It contains everything behind Section V of the paper (evaluation of the generative stage on public data) and the
 context-gating test of Section IV. The OEM data, the Simulink model and the in-vehicle code of the fuel-level case study
 are confidential and are **not** included; the bench-measured tank curves are reproduced from the thesis (see below).
 
-## Contents
+## Version 1.2.0 — resubmission (leakage-free protocol, `experiments/r2/`)
+
+Version 1.2.0 adds everything behind Section V of the resubmitted paper *"Physics-Audited, Utility-Gated Generative Data
+for Automotive Virtual Sensors: Cross-Domain Evidence and a Model-Based Design Demonstrator"* (resubmission of
+OJVT-2026-10-0916). In versions 1.0.0 and 1.1.0 the scaling bounds and most audit thresholds were computed on training
+and test data together; the runner of `experiments/r2/` removes that leakage, and all results of the resubmission come
+from it. The earlier material below is kept unchanged as the record of the first submission.
+
+| Path | What |
+|---|---|
+| `PREREGISTRATION-R2.md` | Hypotheses, outcomes, decision rules and the smallest effect of interest, committed before any result file used in the paper, with five dated amendments (each states what had been seen when it was written). |
+| `experiments/r2/run_r2.py` | Runner: session-level partitions, 80/20 split inside each drawn session, scaling bounds from the training pool, audit thresholds from the training part of the drawn fraction, DDPM with dequantization and requantization, five-tier audit plus an optional dynamic tier, seven candidates, utility gate (select on 80/20, refit on all drawn sessions; abstains when a draw has no validation window), fidelity scores, injected-violation audit sensitivity (`--audit-sens`), per-tank volume (`--tank-totals`), C export for the software-in-the-loop chain (`--export-c`), regressor early stopping (`--es`, Amendment 5). |
+| `experiments/r2/test_leakage.py` | Unit test: fails if a test-set sample enters the drawn sessions, the scaling bounds or the audit thresholds. `generated/leakage.log` holds its output on every result file. |
+| `experiments/r2/sil_chain.py` | Software-in-the-loop chain: compiles the exported estimator (C99) and replays the held-out test trips sample by sample. |
+| `experiments/r2/gens.py` | Generators (1-D DDPM and others). |
+| `experiments/r2/jobs.txt`, `jobqueue.py`, `queue.log` | Every job (exact arguments; paths are the local ones of the machine that ran them), the queue that ran them one at a time, and its log with start, end and return code of each job. |
+| `experiments/r2/results/<target>/<setting>/s<k>/` | Per-job outputs: `results.json` (every seed, fraction and candidate, with run metadata and code hash), the job log, and one `run_s<seed>_f<fraction>.npz` per run with the saved validation predictions of every candidate (used to replay the gate with fewer validation sessions). Targets: `veh1`, `veh2` (fuel flow), `cell` (LG 18650HG2 SOC), `bess` (BMS-SOC virtual sensor), `besst` (BESS cell temperature); settings: `main`, `curve` (real-only learning curves), `abl_*` (audit ablation), `sil`; also `shift_*` (distribution shifts), `tank_veh1` (per-tank volume) and `es/veh1` (early-stopping sensitivity). |
+| `experiments/r2/analysis/r2_analysis.py` | All statistics: per-seed changes, Holm-corrected families, Wilcoxon, TOST classes, gate reliability curves and selectors, optimistic bias, data equivalence with bootstrap intervals, audit sensitivity, ablation (paired), shifts, per-tank volume → `generated/r2_summary.json`. |
+| `experiments/r2/analysis/make_numbers.py`, `es_sensitivity.py` | Write every number and table of Section V of the paper (`generated/numbers.tex`, `numbers_es.tex`, `tab_*.tex`) and its figures from the summary. |
+| `experiments/r2/run3_submitted.py` | The runner of the first submission, for comparison. |
+
+Reproduce the paper's numbers from the archived results (from `experiments/r2/`):
+
+    python analysis/r2_analysis.py results generated
+    python analysis/make_numbers.py generated/r2_summary.json .
+    python analysis/es_sensitivity.py results generated
+    python test_leakage.py results <folder with the converted datasets>   # needs the data, see below
+
+Rerun a job: take its line from `jobs.txt` (the arguments after the second `|`) and run `python -u run_r2.py <args>`
+with the converted datasets of the table below. The jobs took about 120 h on one RTX 3060 in total; `queue.log` gives the duration of each.
+
+## Contents (versions 1.0.0 and 1.1.0, first submission)
 
 | Path | What |
 |---|---|
@@ -71,5 +102,5 @@ See `CITATION.cff`. Please cite the paper and this archive: doi:10.5281/zenodo.2
 ## Acknowledgment
 
 This study was financed in part by the Coordenação de Aperfeiçoamento de Pessoal de Nível Superior — Brasil (CAPES).
-Generative AI tools (Claude, Anthropic) were used to assist in writing and checking the analysis scripts; the authors
+Generative AI tools (Claude, Anthropic) were used to assist in writing and checking the analysis scripts and in drafting and editing the documentation; the authors
 reviewed all content and take full responsibility for it.

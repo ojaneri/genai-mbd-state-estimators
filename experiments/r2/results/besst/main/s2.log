@@ -1,0 +1,18 @@
+seed 2 frac 0.01: real 0.4619 real_full 0.4673 ddpm 0.4588 gate hyb_resid_w0.3 0.4725 audit 0.767 nval 661 | 1147s total 1154s
+seed 2 frac 0.02: real 0.4529 real_full 0.446 ddpm 0.4592 gate hyb_feat_real 0.4445 audit 0.697 nval 1374 | 1124s total 2278s
+seed 2 frac 0.05: real 0.4273 real_full 0.4256 ddpm 0.42 gate hyb_feat_w0.3 0.4214 audit 0.792 nval 3281 | 1108s total 3385s
+seed 2 frac 0.1: real 0.4057 real_full 0.3957 ddpm 0.3942 gate real 0.4057 audit 0.769 nval 6696 | 1086s total 4471s
+seed 3 frac 0.01: real 0.4747 real_full 0.462 ddpm 0.464 gate hyb_resid_w0.3 0.4864 audit 0.775 nval 687 | 1133s total 5604s
+seed 3 frac 0.02: real 0.4474 real_full 0.4403 ddpm 0.4494 gate real 0.4474 audit 0.817 nval 1358 | 1125s total 6729s
+seed 3 frac 0.05: real 0.4034 real_full 0.3945 ddpm 0.3933 gate genphys_rfill_w0.3 0.3978 audit 0.841 nval 3360 | 1118s total 7847s
+D:\GenAI-article\experiments\r2/run_r2.py:404: ResourceWarning: unclosed file <_io.TextIOWrapper name='D:/GenAI-article/experiments/out_r2/besst/main/s2/results.json' mode='w' encoding='cp1252'>
+  json.dump(res, open(f'{OUT}/results.json', 'w'), indent=1, default=float)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+seed 3 frac 0.1: real 0.3987 real_full 0.4008 ddpm 0.3805 gate gen_rfill_w0.3 0.3805 audit 0.833 nval 6624 | 1085s total 8932s
+D:\GenAI-article\experiments\r2/run_r2.py:404: ResourceWarning: unclosed file <_io.TextIOWrapper name='D:/GenAI-article/experiments/out_r2/besst/main/s2/results.json' mode='w' encoding='cp1252'>
+  json.dump(res, open(f'{OUT}/results.json', 'w'), indent=1, default=float)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+D:\GenAI-article\experiments\r2/run_r2.py:406: ResourceWarning: unclosed file <_io.TextIOWrapper name='D:/GenAI-article/experiments/out_r2/besst/main/s2/results.json' mode='w' encoding='cp1252'>
+  json.dump(res, open(f'{OUT}/results.json', 'w'), indent=1, default=float)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+done 8932s

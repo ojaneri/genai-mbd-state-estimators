@@ -1,0 +1,5 @@
+seed 2 frac 0.01: real 3.41 real_full 3.027 ddpm 2.629 gate hyb_feat_w0.3 2.623 audit 0.985 nval 140 | 522s total 523s
+seed 2 frac 0.02: real 2.892 real_full 2.756 ddpm 2.509 gate hyb_feat_w0.3 2.521 audit 0.990 nval 283 | 522s total 1045s
+seed 3 frac 0.01: real 3.523 real_full 3.012 ddpm 2.818 gate hyb_resid_w0.3 2.795 audit 0.970 nval 134 | 712s total 1758s
+seed 3 frac 0.02: real 2.945 real_full 2.794 ddpm 2.702 gate hyb_feat_w0.3 2.704 audit 0.971 nval 254 | 674s total 2432s
+done 2432s

@@ -1,0 +1,20 @@
+{
+ "steps_diff_gt_1e3": 0.007035883519894744,
+ "p99_abs_diff": 0.0,
+ "choice": "genphys_rfill_w0.3",
+ "kind": "hgb",
+ "seed": 0,
+ "frac": 0.02,
+ "n_trees": 300,
+ "n_nodes": 18300,
+ "test_steps": 194574,
+ "max_abs_diff_c_vs_python": 1.6207156062816779,
+ "mae_c": 2.660638617448148,
+ "mae_python": 2.6606003693811706,
+ "test_MAE_runner": 2.660600369381171,
+ "mean_step_us": 6.5706,
+ "max_step_us": 403.1,
+ "static_table_bytes": 585600,
+ "object_bytes": 590455,
+ "gcc": "gcc.exe (Rev5, Built by MSYS2 project) 16.1.0"
+}

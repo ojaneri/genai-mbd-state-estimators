@@ -1,0 +1,9 @@
+seed 4 frac 0.01: real 0.08154 real_full 0.08059 ddpm 0.05204 gate gen_rfill_w0.3 0.05204 audit 0.801 nval 668 | 1146s total 1152s
+seed 4 frac 0.02: real 0.07886 real_full 0.0674 ddpm 0.04579 gate hyb_feat_w0.3 0.04055 audit 0.925 nval 1318 | 1135s total 2287s
+seed 4 frac 0.05: real 0.0498 real_full 0.04499 ddpm 0.04235 gate hyb_feat_w0.3 0.04092 audit 0.867 nval 3303 | 1112s total 3399s
+seed 4 frac 0.1: real 0.04517 real_full 0.04518 ddpm 0.03757 gate hyb_feat_real 0.0373 audit 0.878 nval 7001 | 1101s total 4500s
+seed 5 frac 0.01: real 0.09336 real_full 0.08924 ddpm 0.07628 gate hyb_feat_w0.3 0.06017 audit 0.758 nval 604 | 1154s total 5654s
+seed 5 frac 0.02: real 0.07103 real_full 0.07004 ddpm 0.04851 gate hyb_feat_w0.3 0.04382 audit 0.909 nval 1245 | 1133s total 6787s
+seed 5 frac 0.05: real 0.04454 real_full 0.04447 ddpm 0.03976 gate hyb_feat_w0.3 0.03687 audit 0.894 nval 3437 | 1111s total 7898s
+seed 5 frac 0.1: real 0.04007 real_full 0.03964 ddpm 0.03618 gate hyb_feat_real 0.03561 audit 0.837 nval 6875 | 1088s total 8986s
+done 8986s

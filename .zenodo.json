@@ -1,7 +1,7 @@
 {
   "title": "Physics-Guided Generative AI for Automotive State Estimation and Embedded Deployment: code, results and preregistrations",
   "upload_type": "software",
-  "description": "Code, per-seed results and pre-registration records of the evaluation of a generative-AI and machine-learning model-based design pipeline for automotive state estimators on public data: vehicle fuel flow (two cars), battery-cell state of charge and a field battery energy storage system (state of charge and cell temperature). Includes the data-reduction protocol, generators (DDPM, TimeGAN, recurrent VAE, VAR, block bootstrap), physical audits, physics-structured and hybrid models, the utility gate, and the context-gating test of refuel detection.",
+  "description": "Code, per-seed results and pre-registration records of the evaluation of a generative-AI and machine-learning model-based design pipeline for automotive state estimators on public data: vehicle fuel flow (two cars), battery-cell state of charge and a field battery energy storage system (state of charge and cell temperature). Includes the data-reduction protocol, generators (DDPM, TimeGAN, recurrent VAE, VAR, block bootstrap), physical audits, physics-structured and hybrid models, the utility gate, and the context-gating test of refuel detection. Version 1.2.0 adds the leakage-free protocol of the resubmitted paper (experiments/r2): runner, leakage unit test, software-in-the-loop chain, analysis scripts, per-seed results with saved validation predictions, and the preregistration with five dated amendments.",
   "creators": [
     {
       "name": "Dominguez, Rafael Santos",
@@ -49,5 +49,5 @@
   ],
   "grants": [],
   "notes": "This study was financed in part by CAPES (Brazil).",
-  "version": "1.1.0"
+  "version": "1.2.0"
 }

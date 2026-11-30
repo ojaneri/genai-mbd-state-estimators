@@ -1,0 +1,3 @@
+seed 4 frac 0.01: real 3.321 real_full 3.13 ddpm 2.62 gate hyb_feat_w0.3 2.694 audit 0.984 nval 146 | 527s total 529s
+seed 4 frac 0.02: real 3.311 real_full 3.255 ddpm 2.72 gate gen_rfill_w0.3 2.72 audit 0.988 nval 167 | 522s total 1052s
+done 1052s
